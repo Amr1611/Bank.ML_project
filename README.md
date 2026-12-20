@@ -1,1 +1,1 @@
-# Bank.ML_project
+#This project builds a machine learning model that decides whether a banknote is genuine or forged. The #goal is to use image-derived measurements to classify each note automatically. The work uses Python(pandas, scikit-learn) and a Logistic Regression classifier, as the assignment requires.
